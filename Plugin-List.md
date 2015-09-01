@@ -14,7 +14,7 @@ These are user-centric plugins.
 * [**botalive**](https://github.com/hangoutsbot/hangoutsbot/wiki/Botalive-Plugin): 
   advances the bot's last read status (watermark) every 15 minutes for global admins
   1-to-1s, and groups every 3 hours - so that you know the bot is working
-* [**cam_mail_intercept**](https://github.com/hangoutsbot/hangoutsbot/wiki/Cam-Mail-Intercept-Plugin): captures notification messages from surveillance and other domotics systems. Grab live camera snapshots from within a conversation.
+* [**cam_mail_intercept**](https://github.com/hangoutsbot/hangoutsbot/wiki/Cam-Mail-Intercept-Plugin): captures notification messages and images from surveillance and other domotics systems. Grab live camera snapshots from within a conversation.
 * [**chance**](https://github.com/hangoutsbot/hangoutsbot/wiki/Chance-Plugin):
   users can roll a dice and flip coins
 * [**chatlogger**](https://github.com/hangoutsbot/hangoutsbot/wiki/Chatlogger-Plugin):
